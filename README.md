@@ -9,6 +9,14 @@
 </div>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readmes.pages.dev/text/say/UI%2FUX%20%C2%B7%20FULL-STACK%20%C2%B7%20QA%20%26%20SECURITY/typing/size-16/color-FF5A26" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readmes.pages.dev/text/say/UI%2FUX%20%C2%B7%20FULL-STACK%20%C2%B7%20QA%20%26%20SECURITY/typing/size-16/color-B82E00" />
+    <img alt="UI/UX · FULL-STACK · QA &amp; SECURITY" src="https://readmes.pages.dev/text/say/UI%2FUX%20%C2%B7%20FULL-STACK%20%C2%B7%20QA%20%26%20SECURITY/typing/size-16/color-FF5A26" />
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://atlantikmnwg.pages.dev/">
     <img src="https://img.shields.io/badge/PORTFOLIO-atlantikmnwg.pages.dev-FF5A26?style=flat-square&labelColor=0E0E0C" alt="Portfolio" />
   </a>
