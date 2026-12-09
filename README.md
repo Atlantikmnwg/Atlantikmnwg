@@ -54,9 +54,9 @@ Informatics student at **UIN Syarif Hidayatullah Jakarta** (GPA `3.66 / 4.00`) w
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,cpp,astro,nextjs,react,tailwind,fastapi,nodejs,prisma,postgres,mysql,linux,kali,ubuntu,git,github,vercel,figma,ps&perline=11&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,cpp,astro,nextjs,react,tailwind,fastapi,nodejs,prisma,postgres,mysql,linux,kali,ubuntu,git,github,vercel,figma,ps&perline=11&theme=light" />
-    <img alt="Technical Stack Icons" src="https://skillicons.dev/icons?i=ts,js,py,java,cpp,astro,nextjs,react,tailwind,fastapi,nodejs,prisma,postgres,mysql,linux,kali,ubuntu,git,github,vercel,figma,ps&perline=11&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img alt="Technical Stack Icons" src="./assets/stack-dark.svg" />
   </picture>
 </div>
 
@@ -115,16 +115,6 @@ Informatics student at **UIN Syarif Hidayatullah Jakarta** (GPA `3.66 / 4.00`) w
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Atlantikmnwg&background=0E0E0C&border=2E2C27&stroke=2E2C27&ring=FF5A26&fire=FF5A26&currStreakNum=F4F0E8&sideNums=F4F0E8&currStreakLabel=FF5A26&sideLabels=B8B2A6&dates=948E82&border_radius=0" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Atlantikmnwg&background=F3EFE6&border=CFC8BA&stroke=CFC8BA&ring=B82E00&fire=B82E00&currStreakNum=121210&sideNums=121210&currStreakLabel=B82E00&sideLabels=3D3A34&dates=59554D&border_radius=0" />
     <img alt="GitHub Streak Stats" src="https://streak-stats.demolab.com?user=Atlantikmnwg&background=0E0E0C&border=2E2C27&stroke=2E2C27&ring=FF5A26&fire=FF5A26&currStreakNum=F4F0E8&sideNums=F4F0E8&currStreakLabel=FF5A26&sideLabels=B8B2A6&dates=948E82&border_radius=0" width="100%" />
-  </picture>
-</div>
-
-<br />
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Atlantikmnwg&bg_color=0E0E0C&color=948E82&line=FF5A26&point=F4F0E8&area=true&area_color=FF5A26&title_color=F4F0E8&hide_border=false&radius=0" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Atlantikmnwg&bg_color=F3EFE6&color=59554D&line=B82E00&point=121210&area=true&area_color=B82E00&title_color=121210&hide_border=false&radius=0" />
-    <img alt="GitHub Commit Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Atlantikmnwg&bg_color=0E0E0C&color=948E82&line=FF5A26&point=F4F0E8&area=true&area_color=FF5A26&title_color=F4F0E8&hide_border=false&radius=0" width="100%" />
   </picture>
 </div>
 
