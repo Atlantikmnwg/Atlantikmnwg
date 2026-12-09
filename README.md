@@ -50,14 +50,28 @@ Informatics student at **UIN Syarif Hidayatullah Jakarta** (GPA `3.66 / 4.00`) w
 
 ### `[03]` MATRIX // STACK & CREDENTIALS
 
-#### Technical Stack
+#### Core Stack Icons
 
-```text
-UI/UX & FRONTEND    TypeScript · JavaScript · Astro · Next.js · React · Tailwind CSS · Design Systems
-BACKEND & DATA      Python · FastAPI · Node.js · Prisma · PostgreSQL · MySQL · FFmpeg
-QA & SECURITY       Functional QA Testing · Web Pentesting · Routing & Switching · VLAN / NAT · Subnetting
-SYSTEMS & TOOLING   Red Hat Enterprise Linux · Kali Linux · Ubuntu · macOS · Git & GitHub · Vercel · Clerk
-```
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,cpp,astro,nextjs,react,tailwind,fastapi,nodejs,prisma,postgres,mysql,linux,kali,ubuntu,git,github,vercel,figma,ps&perline=11&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,cpp,astro,nextjs,react,tailwind,fastapi,nodejs,prisma,postgres,mysql,linux,kali,ubuntu,git,github,vercel,figma,ps&perline=11&theme=light" />
+    <img alt="Technical Stack Icons" src="https://skillicons.dev/icons?i=ts,js,py,java,cpp,astro,nextjs,react,tailwind,fastapi,nodejs,prisma,postgres,mysql,linux,kali,ubuntu,git,github,vercel,figma,ps&perline=11&theme=dark" />
+  </picture>
+</div>
+
+<br />
+
+#### Disciplines & Tooling
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Functional_QA-Testing-171714?style=flat-square&logo=checkmarx&logoColor=FF5A26" alt="Functional QA" />
+  <img src="https://img.shields.io/badge/Web_Pentesting-Security-171714?style=flat-square&logo=owasp&logoColor=FF5A26" alt="Web Pentesting" />
+  <img src="https://img.shields.io/badge/Cisco-CCNA_Networking-171714?style=flat-square&logo=cisco&logoColor=FF5A26" alt="Cisco CCNA" />
+  <img src="https://img.shields.io/badge/Red_Hat-RHEL_9.3-171714?style=flat-square&logo=redhat&logoColor=FF5A26" alt="Red Hat RHEL" />
+  <img src="https://img.shields.io/badge/FFmpeg-Media_Pipeline-171714?style=flat-square&logo=ffmpeg&logoColor=FF5A26" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/Cloudflare-Pages-171714?style=flat-square&logo=cloudflarepages&logoColor=FF5A26" alt="Cloudflare Pages" />
+</p>
 
 #### Verified Credentials (Credly)
 
@@ -72,9 +86,9 @@ SYSTEMS & TOOLING   Red Hat Enterprise Linux · Kali Linux · Ubuntu · macOS ·
 
 ---
 
-### `[04]` TELEMETRY // AUTO-UPDATING GITHUB STATS
+### `[04]` TELEMETRY // AUTO-UPDATING GITHUB STATS & BONSAI
 
-> Account metrics and byte-weighted language distribution below are regenerated automatically via [GitHub Actions](./.github/workflows/update-stats.yml) whenever repositories or codebases change, paired with live contribution streak and commit activity graphs.
+> Account metrics, byte-weighted language distribution, and the procedural Git Bonsai specimen below are updated automatically via [GitHub Actions](./.github/workflows/update-stats.yml) and [git-bonsai](./.github/workflows/bonsai.yml), paired with live contribution streak and commit activity graphs.
 
 <div align="center">
   <picture>
@@ -82,6 +96,16 @@ SYSTEMS & TOOLING   Red Hat Enterprise Linux · Kali Linux · Ubuntu · macOS ·
     <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
     <img alt="Auto-Synced GitHub Telemetry" src="./assets/telemetry-dark.svg" width="100%" />
   </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <a href="https://github.com/egorthinks/git-bonsai">
+    <img src="./output/bonsai-growth.gif" width="360" alt="Procedural Git Bonsai grown from Atlantikmnwg commit history" />
+  </a>
+  <br />
+  <sub><b>SPECIMEN // GIT-BONSAI</b> &middot; Deterministic pixel-art tree grown from repository history &amp; languages</sub>
 </div>
 
 <br />
@@ -108,8 +132,20 @@ SYSTEMS & TOOLING   Red Hat Enterprise Linux · Kali Linux · Ubuntu · macOS ·
 
 ### `[05]` COLOPHON // CONNECT
 
-- **Portfolio:** [https://atlantikmnwg.pages.dev/](https://atlantikmnwg.pages.dev/)
-- **LinkedIn:** [in/lintasatlantikmannawang](https://www.linkedin.com/in/lintasatlantikmannawang/)
-- **Instagram:** [@atlantik.mnwg](https://www.instagram.com/atlantik.mnwg/)
-- **Telegram:** [@Azurogz](https://t.me/Azurogz)
-- **Email:** [barlan12312@gmail.com](mailto:barlan12312@gmail.com)
+<p align="center">
+  <a href="https://atlantikmnwg.pages.dev/">
+    <img src="https://img.shields.io/badge/Portfolio-atlantikmnwg.pages.dev-FF5A26?style=flat-square&logo=astro&logoColor=0E0E0C&labelColor=0E0E0C" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/lintasatlantikmannawang/">
+    <img src="https://img.shields.io/badge/LinkedIn-lintasatlantikmannawang-171714?style=flat-square&logo=linkedin&logoColor=F4F0E8&labelColor=0E0E0C" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/atlantik.mnwg/">
+    <img src="https://img.shields.io/badge/Instagram-%40atlantik.mnwg-171714?style=flat-square&logo=instagram&logoColor=F4F0E8&labelColor=0E0E0C" alt="Instagram" />
+  </a>
+  <a href="https://t.me/Azurogz">
+    <img src="https://img.shields.io/badge/Telegram-%40Azurogz-171714?style=flat-square&logo=telegram&logoColor=F4F0E8&labelColor=0E0E0C" alt="Telegram" />
+  </a>
+  <a href="mailto:barlan12312@gmail.com">
+    <img src="https://img.shields.io/badge/Email-barlan12312%40gmail.com-171714?style=flat-square&logo=gmail&logoColor=F4F0E8&labelColor=0E0E0C" alt="Email" />
+  </a>
+</p>
